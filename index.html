@@ -6,6 +6,119 @@
     <title>Document</title>
 </head>
 <body>
+    <nav>
+        <ul class='navBarre">
+            <li><a class='allow' href=''>Acceuil</a></li>
+            <li><a href=''>Document</a></li>
+            <li><a href=''>Certification</a></li>
+            <li><a href=''>Projet</a></li>
+            <li><a href=''>Mémoire</a></li>
+            <li><a class='login' href=''>Mon Espace</a></li>
+        </ul>
+    </nav>
+    
+    <header>
+        <div class="profilPic">
+            <img src="ta-photo.jpg" alt="Photo de profil"/>
+        </div>
+        <h1>>Bienvenue sur mon portefolio</h1>
+    </header>
+    
+    <div class="fram">
+        <h2>La nouveaute</h2> <!-- Flux RSS qui récupère une information du jour -->
+        <p>
+            La veille informatique est très importante et il faut rester informer des différentes nouveauté qui peuvent survenir
+            aux fils des jours. Sur l'évolution est impératif !
+        </p>
+
+        <div class="article">
+            <p id="date"></p>
+            <h3 id="titre"></h3>
+            <p id="resume"></p>
+
+        <!-- L'élément caché qui stocke le lien -->
+            <a id="lien" href="#" target="_blank"></a>
+
+                <!-- Le bouton visible -->
+            <button class="button" onclick="ouvrirLien()">Lire l'article</button>
+          </div>
+        </div>
+
+        <!-- A propos -->
+        <div class="fram">
+            <h2>A propos</h2>
+            <p>
+                Je suis Mathei, étudiant en Brevet de Technicien Supérieur Service aux Organisation dans le lycée Regionnal Polyvalant Maurice Merleau-Ponty. Avant j'ai pu faire un baccalauréat
+                au lycée Polyvalant Jean Monnet-Mermoz à Aurillac où j'ai effectué 2 stages au <a href='https://cantal.fr'>Conseil départemental du Cantal</a> au sein de la Direction des Service d'information
+                et Du Numérique (DSIDN) au Service SIPTAN en temps que support de niveau 1. Ici vous retrouverez toute les informations concernant mon parcours, mes projets personnel et professionnel avec des
+                solution réutilisable, mais aussi les informations de mon mémoire informatique regroupant toute mes recherches solution et problématique que j'ai pu rencontrer.
+            </p>
+        </div>
+        <!-- Mes compétences -->
+         <div class="fram">
+            <section class="competences">
+                <h2>Mes Compétences</h2>
+                <div class="grid">
+
+                    <div class="card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                    <span>HTML</span>
+                    </div>
+
+                    <div class="card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                    <span>CSS</span>
+                    </div>
+
+                    <div class="card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows11"/>
+                    <span>Windows</span>
+                    </div>
+
+                    <div class="card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux"/>
+                    <span>Linux</span>
+                    </div>
+
+                    <div class="card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python"/>                    
+                    <span>Python</span>
+                    </div>
+
+                    <div class="card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode"/>
+                    <span>Visual Studio Code</span>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+
+        <div class="Contact">
+            <h2>Contactez moi</h2>
+            <p>Hésitez pas à me contacter</p>
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
+        </div>
+
+        <footer>
+            <p>(c) 2026 - Mathéï Planchat - mon porte folio :o</p>
+        </footer>
+
+        
+        <!-- import des fichiers js et librarie-->
+        <!-- 1. AOS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+        <!-- 2. Typed.js -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.umd.js"></script>
+
+        <!-- 3. Swiper -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/10.3.1/swiper-bundle.min.js"></script>
+
+        <!-- 4. Ton script EN DERNIER -->
+        <script src="script.js"></script>
+                  
     
 </body>
 </html>
