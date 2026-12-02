@@ -5,20 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Import des bibliothèque -->
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" /> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    
     <link rel="stylesheet" href="style.css">
     <title>Acceuil</title>
-    
 </head>
-<body>
-    <nav>
-        <ul class='navBarre">
-            <li><a class='allow' href=''>Acceuil</a></li>
-            <li><a href=''>Document</a></li>
-            <li><a href=''>Certification</a></li>
-            <li><a href=''>Projet</a></li>
-            <li><a href=''>Mémoire</a></li>
-            <li><img src='Icon du site.png' alt="Icon du site"/></li>
+    
+<body class="bg-slate-950 text-slate-200">
+    <nav class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+        <ul class="hidden items-center gap-8 text-sm font-medium md:flex">
+            <li><a class='allow' href='' class="text-slate-300 transition hover:text-white">Acceuil</a></li>
+            <li><a href='' class="text-slate-300 transition hover:text-white">Document</a></li>
+            <li><a href='' class="text-slate-300 transition hover:text-white">Certification</a></li>
+            <li><a href='' class="text-slate-300 transition hover:text-white">Projet</a></li>
+            <li><a href='' class="text-slate-300 transition hover:text-white">Mémoire</a></li>
         </ul>
+        
+        <a href="#" class="text-xl font-bold tracking-tight text-white">
+            Ton<span class="text-indigo-400">Nom</span>
+        </a>
+        
     </nav>
     
     <header>
