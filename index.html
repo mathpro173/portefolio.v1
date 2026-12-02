@@ -12,25 +12,48 @@
 </head>
     
 <body class="bg-slate-950 text-slate-200">
-    <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
-      <nav class="mx-auto flex max-w-full items-center justify-between px-6 py-6">
-    
-        <!-- Liens à gauche, plus gros -->
-        <ul class="flex items-center gap-10 text-lg font-semibold">
-          <li><a href="#" class="text-slate-300 transition hover:text-white">Accueil</a></li>
-          <li><a href="#" class="text-slate-300 transition hover:text-white">Document</a></li>
-          <li><a href="#" class="text-slate-300 transition hover:text-white">Certification</a></li>
-          <li><a href="#" class="text-slate-300 transition hover:text-white">Projet</a></li>
-          <li><a href="#" class="text-slate-300 transition hover:text-white">Mémoire</a></li>
-        </ul>
-    
-        <!-- Logo à droite -->
-        <a href="#" class="text-4xl font-bold tracking-tight text-white">
-          Porte<span class="text-indigo-400">Folio</span>
-        </a>
-    
-      </nav>
-    </header>
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/80 backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-6">
+ 
+      <!-- Liens (cachés sur mobile, visibles dès md) -->
+      <ul class="hidden items-center gap-10 text-lg font-semibold md:flex">
+        <li><a href="#" class="text-slate-300 transition hover:text-white">Accueil</a></li>
+        <li><a href="#" class="text-slate-300 transition hover:text-white">Document</a></li>
+        <li><a href="#" class="text-slate-300 transition hover:text-white">Certification</a></li>
+        <li><a href="#" class="text-slate-300 transition hover:text-white">Projet</a></li>
+        <li><a href="#" class="text-slate-300 transition hover:text-white">Mémoire</a></li>
+      </ul>
+ 
+      <!-- Bouton burger (visible uniquement sur mobile) -->
+      <button id="menu-btn" class="md:hidden" aria-label="Ouvrir le menu" aria-expanded="false">
+        <!-- Icône burger -->
+        <svg id="icon-open" class="h-8 w-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <!-- Icône croix -->
+        <svg id="icon-close" class="hidden h-8 w-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+ 
+      <!-- Logo à droite -->
+      <a href="#" class="text-3xl font-bold tracking-tight text-white">
+        Porte<span class="text-indigo-400">Folio</span>
+      </a>
+    </nav>
+ 
+    <!-- Menu mobile (caché par défaut) -->
+    <div id="mobile-menu" class="hidden border-t border-white/10 px-6 pb-6 md:hidden">
+      <ul class="flex flex-col gap-2 pt-4 text-lg font-semibold">
+        <li><a href="#" class="block rounded-lg px-3 py-3 text-slate-300 transition hover:bg-white/5 hover:text-white">Accueil</a></li>
+        <li><a href="#" class="block rounded-lg px-3 py-3 text-slate-300 transition hover:bg-white/5 hover:text-white">Document</a></li>
+        <li><a href="#" class="block rounded-lg px-3 py-3 text-slate-300 transition hover:bg-white/5 hover:text-white">Certification</a></li>
+        <li><a href="#" class="block rounded-lg px-3 py-3 text-slate-300 transition hover:bg-white/5 hover:text-white">Projet</a></li>
+        <li><a href="#" class="block rounded-lg px-3 py-3 text-slate-300 transition hover:bg-white/5 hover:text-white">Mémoire</a></li>
+      </ul>
+    </div>
+  </header>
     
     <div class="fram">
         <h2>La nouveaute</h2> <!-- Flux RSS qui récupère une information du jour -->
