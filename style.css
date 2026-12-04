@@ -1,0 +1,109 @@
+body {
+  background-color: #0D0B1C;
+  color: #FFFFFF;
+  font-family: 'Arial', sans-serif;
+}
+
+.navbar-perso {
+  background-color: #1f1c3a; /* violet foncé, proche de vos cartes */
+  color: #000000; /* texte blanc */
+  border-radius: 12px; /* coins arrondis */
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15); /* ombre douce */
+}
+
+.fram {
+  background-color: #1E1C3A;
+  margin-top: 2%;
+  margin-bottom: 2%;
+  margin-left: 1.5%;
+  margin-right: 1.5%;
+  padding: 1% 1%;
+  border-radius: 12px;
+  border-bottom: 1px solid #1E1C3A;
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  padding: 16px 40px;
+}
+
+.violet {
+  color: #5A4FCF;
+}
+
+
+/* header acceuil */
+.Page-dacceuil {
+  background-color: #1f1c3a; /* violet foncé */
+  color: #FFFFFF;
+  padding: 10% 25%;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  text-align: center;
+}
+
+/* Tableau de competence */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 4 colonnes */
+  gap: 16px;
+}
+
+.card {
+  background: #12102A;
+  border: 1px solid #1E1C3A;
+  border-radius: 12px;
+  padding: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10%;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.card:hover {
+  border-color: #5A4FCF;
+  transform: translateY(-4px); /* effet flottant au survol */
+}
+
+.card img {
+  width: 52px;
+  height: 52px;
+}
+
+.card span {
+  font-size: 14px;
+  color: #A89FC0;
+}
+
+/* Contact */
+.Contact {
+  background-color: #e3e1f41f;
+  margin-top: 2%;
+  margin-bottom: 2%;
+  margin-left: 15%;
+  margin-right: 15%;
+  padding: 1% 1%;
+  border-radius: 12px;
+  border-bottom: 1px solid #1E1C3A;
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  padding: 5% 5%;
+  text-align: center;
+
+}
+
+.Contact img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;    /* recadre sans déformer */
+  object-fit: contain;  /* affiche tout sans déformer */
+  margin-right: 16px; /* espace à droite de chaque image */
+}
+
+/* Footer de la page */
+footer {
+  background-color: #e3e1f41f;
+  margin-top: 2%;
+  padding: 1% 1%;
+  border-bottom: 1px solid #1E1C3A;
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  padding: 1%;
+  text-align: center;
+}
