@@ -17,7 +17,7 @@ body {
 
 .fram {
   background-color: #1E1C3A;
-  margin-top: 2%;
+  margin-top: 7.5%;
   margin-bottom: 2%;
   margin-left: 1.5%;
   margin-right: 1.5%;
@@ -58,14 +58,16 @@ body {
   line-height: 1.5;
 }
 
+
+
 /* Cadre de l'article css */
 
 .description {
   background-color: #1E1C3A;
   margin-top: 2%;
-  margin-bottom: 2%;
   margin-left: 0.5%;
   margin-right: 0.5%;
+  margin: 5%;
   padding: 1% 1%;
   border-radius: 12px;
   border-bottom: 1px solid #1E1C3A;
@@ -78,10 +80,40 @@ body {
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
   padding: 16px;
-  margin-top: 2%;
+  margin-top: 3%;
   margin-right: 0.5%;
   margin-left: 0.5%;
 
+}
+
+body {
+  background-color: #0a0b0d;
+}
+
+.card button {
+  width: 195px;
+  height: 38px;
+  background-color: transparent;
+  color: #0dcaf0;
+  border: 1px solid #087990;
+  border-radius: 8px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+/* Effet au survol (ajout, non visible sur l'image) */
+.card button:hover {
+  background-color: #0dcaf0;
+  border-color: #0dcaf0;
+  color: #000;
+}
+
+/* Navigation au clavier */
+.card button:focus-visible {
+  outline: 3px solid rgba(13, 202, 240, 0.5);
+  outline-offset: 2px;
 }
 
 .card h3 {
@@ -128,7 +160,7 @@ body {
   background: #12102A;
   border: 1px solid #1E1C3A;
   border-radius: 12px;
-  padding: 20%;
+  padding: 25%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -154,16 +186,17 @@ body {
 /* Contact */
 .Contact {
   background-color: #e3e1f41f;
-  margin-top: 2%;
+  margin-top: 10%;
   margin-bottom: 2%;
-  margin-left: 15%;
-  margin-right: 15%;
-  padding: 1% 1%;
+  margin-left: 10%;
+  margin-right: 10%;
   border-radius: 12px;
   border-bottom: 1px solid #1E1C3A;
   box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
-  padding: 5% 5%;
+  padding: 10% 10%;
+  width: 80%;
   text-align: center;
+  
 
 }
 
