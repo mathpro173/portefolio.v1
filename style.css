@@ -4,6 +4,10 @@ body {
   font-family: 'Arial', sans-serif;
 }
 
+.container {
+  max-width: 95%;
+}
+
 .navbar-perso {
   background-color: #1f1c3a; /* violet foncé, proche de vos cartes */
   color: #000000; /* texte blanc */
@@ -36,7 +40,81 @@ body {
   padding: 10% 25%;
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  margin-top: 2%;
+  margin-bottom: 3.5%;
   text-align: center;
+}
+
+.Page-dacceuil h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+  color: #8025cf; /* violet */
+  font-weight: bold;
+}
+
+.Page-dacceuil p {
+  font-size: 16px;
+  color: #807a92; /* gris clair */
+  line-height: 1.5;
+}
+
+/* Cadre de l'article css */
+
+.description {
+  background-color: #1E1C3A;
+  margin-top: 2%;
+  margin-bottom: 2%;
+  margin-left: 0.5%;
+  margin-right: 0.5%;
+  padding: 1% 1%;
+  border-radius: 12px;
+  border-bottom: 1px solid #1E1C3A;
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  padding: 5% 5%;
+}
+
+.card {
+  background-color: #1E1C3A;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(90, 79, 207, 0.15);
+  padding: 16px;
+  margin-top: 2%;
+  margin-right: 0.5%;
+  margin-left: 0.5%;
+
+}
+
+.card h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+  color: #8025cf; /* violet */
+}
+
+.card-subtitle {
+  font-size: 14px;
+  color: #807a92; /* gris clair */
+  margin-bottom: 8px;
+}
+
+.card-text {
+  font-size: 16px;
+  color: #c5bebe;
+  line-height: 1.5;
+}
+
+/* Style pour les différent cadres */
+
+.fram h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+  color: #8025cf; /* violet */
+  font-weight: bold;
+}
+
+.fram p {
+  font-size: 16px;
+  color: #807a92; /* gris clair */
+  line-height: 1.5;
 }
 
 /* Tableau de competence */
@@ -46,7 +124,7 @@ body {
   gap: 16px;
 }
 
-.card {
+.cardSkill {
   background: #12102A;
   border: 1px solid #1E1C3A;
   border-radius: 12px;
@@ -58,17 +136,17 @@ body {
   transition: border-color 0.3s, transform 0.3s;
 }
 
-.card:hover {
+.cardSkill:hover {
   border-color: #5A4FCF;
   transform: translateY(-4px); /* effet flottant au survol */
 }
 
-.card img {
+.cardSkill img {
   width: 52px;
   height: 52px;
 }
 
-.card span {
+.cardSkill span {
   font-size: 14px;
   color: #A89FC0;
 }
@@ -107,3 +185,4 @@ footer {
   padding: 1%;
   text-align: center;
 }
+

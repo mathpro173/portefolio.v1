@@ -68,24 +68,27 @@
 
     <div class="Page-dacceuil">
         <h1>Bienvenue sur mon portfolio</h1>
-        <p class="Sous-titre">Etudiant en BTS Services Informatiques aux Organisations, passionné de réseaux</p>
+        <p>Etudiant en BTS Services Informatiques aux Organisations, passionné de réseaux</p>
         <a href="#projets" class="btn btn-primary me-2">Voir mes projets</a>
         <a href="" class="btn btn-outline-light">Me contacter</a>
      </div>
   
   </header>
     
-    <div class="fram">
+    <div class="fram container py-4">
+      <div class="description">
         <h2>La nouveaute</h2> <!-- Flux RSS qui récupère une information du jour -->
         <p>
             La veille informatique est très importante et il faut rester informer des différentes nouveauté qui peuvent survenir
             aux fils des jours. Sur l'évolution est impératif !
         </p>
-
-        <div class="article">
-            <p id="date"></p>
-            <h3 id="titre"></h3>
-            <p id="resume"></p>
+    </div>
+    <div class="row g-3 justify-content-center">
+        <div class="card col-md-6" style="max-width: 320px;">
+          <div class="card-body">
+            <p class="card-subtitle fg-3" id="date"></p>
+            <h3 class="card-title" id="titre"></h3>
+            <p class="card-text" id="resume"></p>
 
         <!-- L'élément caché qui stocke le lien -->
             <a id="lien" href="#" target="_blank"></a>
@@ -94,6 +97,15 @@
             <button class="button" onclick="ouvrirLien()">Lire l'article</button>
           </div>
         </div>
+
+        <div class="card col-md-6" style="max-width: 320px;">
+          <div class="card-body">
+            <p class="card-subtitle fg-3">XX/XX/XXXX</p>
+            <h3 class="card-title">Dernier projets</h3>
+            <p class="card-text">Voici un exemple de dernier projets réalisés.</p>
+          </div>
+        </div>
+    </div>
 
         <!-- A propos -->
         <div class="fram">
@@ -111,32 +123,32 @@
                 <h2>Mes Compétences</h2>
                 <div class="grid">
 
-                    <div class="card">
+                    <div class="cardSkill">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="col-xs-1 col-sm-3 col-md-4 col-xl-6">
                     <span>HTML</span>
                     </div>
 
-                    <div class="card">
+                    <div class="cardSkill">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="col-xs-1 col-sm-3 col-md-4 col-xl-6">
                     <span>CSS</span>
                     </div>
 
-                    <div class="card">
+                    <div class="cardSkill">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows11" class="col-xs-1 col-sm-3 col-md-4 col-xl-6">
                     <span>Windows</span>
                     </div>
 
-                    <div class="card">
+                    <div class="cardSkill">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" class="col-xs-1 col-sm-3 col-md-4 col-xl-6">
                     <span>Linux</span>
                     </div>
 
-                    <div class="card">
+                    <div class="cardSkill">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="col-xs-1 col-sm-3 col-md-4 col-xl-6"/>                    
                     <span>Python</span>
                     </div>
 
-                    <div class="card">
+                    <div class="cardSkill">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VSCode" class="col-xs-1 col-sm-3 col-md-4 col-xl-6"/>
                     <span>Visual Studio Code</span>
                     </div>
@@ -152,9 +164,9 @@
             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />
         </div>
 
-        <footer>
-            <p>(c) 2026 - Mathéï Planchat - mon portefolio :o</p>
-        </footer>
+  <footer>
+    <p>(c) 2026 - Mathéï Planchat - mon portefolio :o</p>
+  </footer>
 
         
         <!-- import des fichiers js et librarie-->
