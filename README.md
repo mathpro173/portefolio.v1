@@ -31,5 +31,5 @@ Le fonctionnement de la page d'accueil est relativement simple :
 + Correction des fautes au maximum.
 
 #### A fait prochainement
--> Création de ma page de documents et des différentes catégorie. 
--> Création de la recherche dans ces documents.
+- Création de ma page de documents et des différentes catégorie. 
+- Création de la recherche dans ces documents.
