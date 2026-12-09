@@ -2,7 +2,7 @@
 Voici la première version de mon application web de portfolio
 
 ## Présentation
-Voici le protfolio v1 avec la version de boostsrap 6.0.0 et jsdelivr.
+Voici le portfolio v1 avec la version de boostsrap 6.0.0 et jsdelivr.
 - Boostsrap : sert pour ajouter les éléments et des thèmes pré-fabriquer et les intégrer directement a mon application. Il me permet aussi de faire la mise en page des éléments de la page pour qu'elle s'adapte à l'écran. 
 
 - jsdelivr : il me sert a récupérer les icons pour le tableau de compétence en dessous. 
