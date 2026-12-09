@@ -1,0 +1,11 @@
+{
+    "admin":[
+        {
+            
+            "login": "admin-all",
+            "password": "admin123",
+            "token": "15141312"
+            
+        }
+    ]
+}

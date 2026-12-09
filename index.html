@@ -5,72 +5,101 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Import des bibliothèque -->
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" /> 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
     <link rel="stylesheet" href="style.css">
-    <title>Acceuil</title>
+    <title>Accueil</title>
 </head>
     
 <body class="p-3 m-0 border-0 bd-example m-0 border-0">
-    <nav class="navbar navbar-expand-md navbar-perso" data-bs-theme="dark">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">Porte<labbel class='violet'>Folio</labbel></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+  <header>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2 navbar-perso">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Port<labbel class='violet'>folio</labbel></a>
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body">
           <ul class="navbar-nav">
             <li class="nav-item">
-              <a class="nav-link" href="#">Acceuil</a>
+              <a class="nav-link active" aria-current="page" href="#">Accueil</a>
             </li>
+
             <li class="nav-item">
-              <a class="nav-link" href="#">Document</a>
+              <a class="nav-link" href="#">Documents</a>
             </li>
 
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Mémoire</a>
+            </li>
+
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
                 Projets
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="#">Borne d'arcane</a></li>
-                <li><a class="dropdown-item" href="#">Projet plante</a></li>
-              </ul>
+              </button>
+              <div class="menu">
+                <a class="menu-item" href="#">Projet 1</a>
+                <a class="menu-item" href="#">Projet 2</a>
+                <!--<hr class="menu-divider">-->
+              </div>
             </li>
 
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                Certifications
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="#">CNIL</a></li>
-                <li><a class="dropdown-item" href="#">Autre</a></li>
-              </ul>
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                Certification
+              </button>
+              <div class="menu">
+                <a class="menu-item" href="#">CNIL</a>
+                <a class="menu-item" href="#">PIX</a>
+                <a class="menu-item" href="#">Cisco</a>
+                <!--<hr class="menu-divider">-->
+              </div>
             </li>
 
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                Mémoire
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="#">1</a></li>
-                <li><a class="dropdown-item" href="#">2</a></li>
-              </ul>
-            </li>
           </ul>
-
         </div>
+        </dialog>
         <form class="form-inline ml-auto">
-          <button class="btn btn-sm btn-outline-secondary" type="button">Connexion</button>
+          <button class="btn-outline theme-inverse" type="button" data-bs-toggle="drawer" data-bs-target="#drawerWithBothOptions" aria-controls="drawerWithBothOptions">Connexion</button> 
         </form>
       </div>
+
     </nav>
+
+    <!--Drawer de connexion-->
+    <dialog class="drawer drawer-start" data-bs-scroll="true" id="drawerWithBothOptions" aria-labelledby="drawerWithBothOptionsLabel">
+    <div class="drawer-header">
+      <h5 class="drawer-title" id="drawerWithBothOptionsLabel">Connexion</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+    </div>
+    <div class="drawer-body">
+      <form>
+        <div class="mb-3">
+          <label for="exampleInputEmail1" class="form-label">Identifiant</label>
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+          <div id="emailHelp" class="form-text">N'utilisez uniquement votre compte</div>
+        </div>
+        <div class="mb-3">
+          <label for="exampleInputPassword1" class="form-label">Mot de passe</label>
+          <input type="password" class="form-control" id="exampleInputPassword1">
+        </div>
+        <button type="submit" class="btn-outline theme-primary">Connexion</button>
+      </form>
+    </div>
+  </dialog>
+  
+
 
     <div class="Page-dacceuil">
         <h1>Bienvenue sur mon portfolio</h1>
         <p>Etudiant en BTS Services Informatiques aux Organisations, passionné de réseaux</p>
-        <a href="#projets" class="btn btn-primary me-2">Voir mes projets</a>
-        <a href="" class="btn btn-outline-light">Me contacter</a>
+        <a href="#projets" class="btn-solid theme-accent">Voir mes projets</a>
+        <a href="" class="btn-subtle theme-accent">Me contacter</a>
      </div>
   
   </header>
@@ -118,6 +147,7 @@
                 et Du Numérique (DSIDN) au Service SIPTAN en temps que support de niveau 1. Ici vous retrouverez toute les informations concernant mon parcours, mes projets personnel et professionnel avec des
                 solution réutilisable, mais aussi les informations de mon mémoire informatique regroupant toute mes recherches solution et problématique que j'ai pu rencontrer.
             </p>
+
         </div>
         <!-- Mes compétences -->
          <div class="fram">
